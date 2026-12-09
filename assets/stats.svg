@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="60" viewBox="0 0 1000 60" role="img" aria-label="git log --stats — numbers go up">
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    .caret { animation: blink 1s step-end infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <text x="12" y="38" class="mono" font-size="22"><tspan fill="#5ABDFF">~ $</tspan> <tspan fill="#e6edf3" font-weight="700">git log --stats</tspan> <tspan fill="#FF8888"># numbers go up</tspan></text>
+  <rect x="483" y="20" width="10" height="24" fill="#5ABDFF" class="caret"/>
+  <line x1="12" y1="54" x2="988" y2="54" stroke="#1f3a52" stroke-width="2" stroke-dasharray="6 6"/>
+</svg>

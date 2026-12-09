@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="110" viewBox="0 0 1000 110" role="img" aria-label="Connection closed. Off to get a snack.">
+  <style>
+    .mono { font-family: 'Fira Code', 'JetBrains Mono', Consolas, 'Courier New', monospace; }
+    .caret { animation: blink 1s step-end infinite; }
+    .bob { animation: bob 2.4s ease-in-out infinite; transform-origin: center; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes bob { 50% { transform: translateY(-4px); } }
+  </style>
+  <rect x="2" y="2" width="996" height="106" rx="18" fill="#11161f" stroke="#1f3a52" stroke-width="2"/>
+  <text x="40" y="46" class="mono" font-size="16"><tspan fill="#5ABDFF">~ $</tspan> <tspan fill="#e6edf3">logout</tspan></text>
+  <text x="40" y="78" class="mono" font-size="16" fill="#7d8590">Connection closed. Off to get a snack.</text>
+  <rect x="408" y="64" width="9" height="18" fill="#5ABDFF" class="caret"/>
+  <g class="bob" fill="#FFFFFF" fill-opacity="0.9" stroke="#1f3a52" stroke-width="2">
+    <path d="M870 70 a18 18 0 0 1 30 -12 a22 22 0 0 1 42 6 a15 15 0 0 1 3 30 h-72 a12 12 0 0 1 -3 -24 z"/>
+  </g>
+</svg>
