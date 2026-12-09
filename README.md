@@ -1,80 +1,64 @@
-<!-- ☁️ Hero pixel art -->
+<!-- ☁️ Hero pixel art (kept!) -->
 <p align="center">
-  <img src="cinnamonroll.gif" width="100%" alt="Cinnamonroll gif">
+  <img src="cinnamonroll.gif" width="100%" alt="Cinnamoroll gif">
 </p>
 
-<!-- ☁️ Animated typing intro -->
+<!-- ☁️ Terminal header -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=5ABDFF&center=true&vCenter=true&width=600&lines=Hi+there%2C+I%27m+Lucia+%3A%2D%29" alt="Typing SVG">
-</p>
-
-# About me
-
-```
-┏──[ whoami ]─────────────────────────────────────────────────────────┓
-┃           __         __  __     ______     __     ______           ┃
-┃          /\ \       /\ \/\ \   /\  ___\   /\ \   /\  __ \          ┃
-┃          \ \ \____  \ \ \_\ \  \ \ \____  \ \ \  \ \  __ \         ┃
-┃           \ \_____\  \ \_____\  \ \_____\  \ \_\  \ \_\ \_\        ┃
-┃            \/_____/   \/_____/   \/_____/   \/_/   \/_/\/_/        ┃
-┃                                                                    ┃
-┃--------------------------------------------------------------------┃
-┃  > USER:      Lucia (Lucialululu)                                  ┃
-┃--------------------------------------------------------------------┃
-┃  > LOCATION:  Denmark                                              ┃
-┃--------------------------------------------------------------------┃
-┃  > INTEREST:  Earning Money :)                                     ┃
-┃--------------------------------------------------------------------┃
-┃  > CURRENTLY: Probably eating a snack                              ┃
-┃--------------------------------------------------------------------┃
-┃  > OBJECTIVE: Write clean code, eat a good snack,                  ┃
-┃               and keep cute and fun.                               ┃
-┗────────────────────────────────────────────────────────────────────┛
-```
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Lucialululu&label=Profile%20views&color=ff8888&style=flat-square" alt="Profile views">
-</p>
-
-# Tech stack
-
-> ### Languages
-> <img src="https://skillicons.dev/icons?i=py,r,latex,md&theme=light" alt="Languages">
->
-> ### Data & Science
-> <img src="https://skillicons.dev/icons?i=sklearn,anaconda&theme=light" alt="Data tools">
-> <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="48" alt="Jupyter">
-> <img src="https://img.shields.io/badge/NetworkX-5ABDFF?style=for-the-badge&logoColor=white" height="48" alt="NetworkX">
->
-> ### Developer Tools
-> <img src="https://skillicons.dev/icons?i=vscode,git,github,apple&theme=light" alt="Dev tools">
-
----
-
-# Repositories
-
-<p align="center">
-  <a href="https://github.com/Lucialululu/cinnamonroll-cute">
-    <img src="https://opengraph.githubassets.com/1/Lucialululu/cinnamonroll-cute" width="48%" alt="cinnamonroll-cute">
+  <a href="https://github.com/Lucialululu">
+    <img src="assets/header.svg" width="100%" alt="Hi there, I'm Lucia :-) — based in Denmark, probably eating a snack, writing clean code and keeping it cute and fun.">
   </a>
-  <a href="https://github.com/Lucialululu/hammie-shop">
-    <img src="https://raw.githubusercontent.com/Lucialululu/hammie-shop/main/store_examples/front_page.png" width="48%" alt="Hammie Shop">
-  </a>
-  <!-- Add another repo card by copying the <a> block above and changing the repo name -->
 </p>
 
-# Stats on Github
-
+<!-- ☁️ Links -->
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lucialululu&theme=default" height="170" alt="Stats">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lucialululu&theme=default" height="170" alt="Top languages">
+  <img src="assets/links.svg" width="100%" alt="cat links.txt">
 </p>
-
-# Socials
 
 <p align="center">
   <!-- Replace the # with your real links, or delete the ones you don't use -->
   <a href="#"><img src="https://img.shields.io/badge/LinkedIn-5ABDFF?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="#"><img src="https://img.shields.io/badge/Instagram-FF8888?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
   <a href="mailto:you@example.com"><img src="https://img.shields.io/badge/Email-CC9871?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://komarev.com/ghpvc/?username=Lucialululu&label=Profile%20views&color=5ABDFF&style=for-the-badge" alt="Profile views">
+</p>
+
+<!-- ☁️ Stats -->
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="git log --stats">
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Lucialululu&theme=default" height="170" alt="GitHub stats">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Lucialululu&theme=default" height="170" alt="Top languages">
+</p>
+
+<!-- ☁️ Contribution city: redrawn daily by .github/workflows/city.yml -->
+<p align="center">
+  <img src="assets/city.svg" width="100%" alt="Contribution city: one building per day of the last year">
+</p>
+
+<!-- ☁️ Projects -->
+<p align="center">
+  <img src="assets/projects.svg" width="100%" alt="ls ~/projects">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Lucialululu/cinnamonroll-cute"><img src="assets/card-cinnamonroll-cute.svg" width="49%" alt="cinnamonroll-cute"></a>
+  <a href="https://github.com/Lucialululu/hammie-shop"><img src="assets/card-hammie-shop.svg" width="49%" alt="hammie-shop"></a>
+  <!-- Add a project: copy an <a> line above, then make a new card in assets/ -->
+</p>
+
+<!-- ☁️ Tech stack -->
+<p align="center">
+  <img src="assets/stack.svg" width="100%" alt="cat stack.yml">
+</p>
+
+<p align="center">
+  <img src="assets/stack-card.svg" width="100%" alt="Tech stack: Python, R, LaTeX, Markdown · scikit-learn, NetworkX, Jupyter, Anaconda · VS Code, Git, GitHub, macOS">
+</p>
+
+<!-- ☁️ Footer -->
+<p align="center">
+  <img src="assets/footer.svg" width="100%" alt="Connection closed. Off to get a snack.">
 </p>
