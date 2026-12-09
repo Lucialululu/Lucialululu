@@ -47,9 +47,11 @@ for f, emoji, name, l1, l2, tags, accent in PROJECTS:
 
 # ---- tech stack card ----
 STACK = [
-    ("languages", ["Python", "R", "LaTeX", "Markdown"], "#5ABDFF"),
-    ("data",      ["scikit-learn", "NetworkX", "Jupyter", "Anaconda"], "#FF8888"),
-    ("tools",     ["VS Code", "Git", "GitHub", "macOS"], "#CC9871"),
+    ("languages", ["Python", "R", "Julia", "JavaScript", "SQL", "Bash", "JSON"], "#5ABDFF"),
+    ("data",      ["pandas", "NumPy", "SymPy", "scikit-learn", "NetworkX"], "#FF8888"),
+    ("ml",        ["PyTorch", "TensorFlow", "Keras"], "#A8DEFF"),
+    ("plots",     ["Matplotlib", "seaborn"], "#FFC4C4"),
+    ("tools",     ["VS Code", "Git", "Linux", "macOS", "HPC"], "#CC9871"),
 ]
 rows = []
 y = 92
@@ -63,7 +65,8 @@ for key, items, color in STACK:
         x += w + 10
     y += 48
 
-stack_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{y + 20}" viewBox="0 0 1000 {y + 20}" role="img" aria-label="Tech stack: Python, R, LaTeX, Markdown; scikit-learn, NetworkX, Jupyter, Anaconda; VS Code, Git, GitHub, macOS">
+alt = "Tech stack: " + "; ".join(f"{k}: " + ", ".join(v) for k, v, _ in STACK)
+stack_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{y + 20}" viewBox="0 0 1000 {y + 20}" role="img" aria-label="{alt}">
   <style>.mono {{ font-family: {FONT}; }}</style>
   <rect x="2" y="2" width="996" height="{y + 16}" rx="18" fill="#11161f" stroke="#1f3a52" stroke-width="2"/>
   <text x="40" y="52" class="mono" font-size="16" fill="#7d8590"># stack.yml</text>

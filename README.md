@@ -55,7 +55,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stack-card.svg" width="100%" alt="Tech stack: Python, R, LaTeX, Markdown · scikit-learn, NetworkX, Jupyter, Anaconda · VS Code, Git, GitHub, macOS">
+  <img src="assets/stack-card.svg" width="100%" alt="Tech stack: Python, R, Julia, JavaScript, SQL, Bash, JSON · pandas, NumPy, SymPy, scikit-learn, NetworkX · PyTorch, TensorFlow, Keras · Matplotlib, seaborn · VS Code, Git, Linux, macOS, HPC">
 </p>
 
 <!-- ☁️ Footer -->
